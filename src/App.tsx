@@ -1,0 +1,23 @@
+import Header from "@/components/sections/Header";
+import Hero from "@/components/sections/Hero";
+import Features from "@/components/sections/Features";
+import Advantages from "@/components/sections/Advantages";
+import Testimonial from "@/components/sections/Testimonial";
+import FAQ from "@/components/sections/FAQ";
+import Banner from "@/components/sections/Banner";
+import Footer from "@/components/layout/Footer";
+
+export default function App() {
+  return (
+    <>
+      <Header />
+      <Hero />
+      <Features />
+      <Advantages />
+      <Testimonial />
+      <FAQ />
+      <Banner />
+      <Footer />
+    </>
+  );
+}
