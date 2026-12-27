@@ -11,12 +11,14 @@ export default function App() {
   return (
     <>
       <Header />
-      <Hero />
-      <Features />
-      <Advantages />
-      <Testimonial />
-      <FAQ />
-      <Banner />
+      <main id="home">
+        <Hero />
+        <div id="features"><Features /></div>
+        <div id="about"><Advantages /></div>
+        <Testimonial />
+        <div id="faq"><FAQ /></div>
+        <div id="download"><Banner /></div>
+      </main>
       <Footer />
     </>
   );

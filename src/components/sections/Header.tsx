@@ -12,9 +12,9 @@ import {
 } from "@/components/ui/sheet";
 
 const navigation = [
-  { label: "Home", href: "" },
+  { label: "Home", href: "home" },
   { label: "About Us", href: "about" },
-  { label: "Pricing", href: "pricing" },
+  { label: "FAQ", href: "faq" },
   { label: "Features", href: "features" },
 ];
 
@@ -48,15 +48,16 @@ export default function Header() {
                   transition={{ delay: 0.15 + i * 0.07, duration: 0.35 }}
                   whileHover={{ y: -2 }}
                 >
-                  {item.label}
+                  <a href={`#${item.href}`}>{item.label}</a>
                 </motion.li>
               ))}
             </ul>
           </nav>
         </div>
 
-        <motion.button
-          className="hidden lg:block h-[60px] bg-black rounded-lg text-lg w-[180px] text-white cursor-pointer"
+        <motion.a
+          href="#download"
+          className="hidden lg:flex items-center justify-center h-[60px] bg-black rounded-lg text-lg w-[180px] text-white cursor-pointer"
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.4, duration: 0.35 }}
@@ -64,7 +65,7 @@ export default function Header() {
           whileTap={{ scale: 0.97 }}
         >
           Download
-        </motion.button>
+        </motion.a>
 
         {/* Mobile nav */}
         <Sheet>
@@ -102,7 +103,7 @@ export default function Header() {
               <div className="mt-6 px-2">
                 <SheetClose
                   render={
-                    <button className="w-full h-[52px] bg-black rounded-lg text-white text-lg font-medium hover:bg-[#ff5555] cursor-pointer transition-colors active:scale-[0.98]" />
+                    <a href="#download" className="flex items-center justify-center w-full h-[52px] bg-black rounded-lg text-white text-lg font-medium hover:bg-[#ff5555] cursor-pointer transition-colors active:scale-[0.98]" />
                   }
                 >
                   Download
